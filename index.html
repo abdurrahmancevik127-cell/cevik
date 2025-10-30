@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ÇevikSolar - Smart Solar. Strong Future.</title>
+  <link rel="stylesheet" href="assets/css/styles.css" />
+  <!-- Chart.js CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <img src="assets/images/logo.jpeg" alt="CevikSolar logo" class="logo">
+      <div class="brand">
+        <h1>ÇevikSolar</h1>
+        <p class="slogan">Smart Solar. Strong Future.</p>
+      </div>
+    </div>
+    <nav class="main-nav">
+      <a href="#bilgi">Bilgi</a>
+      <a href="#hesaplama">Hesaplama</a>
+      <a href="#grafik">Grafik</a>
+      <a href="#iletisim">İletişim</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="hero" class="hero">
+      <div class="hero-inner">
+        <h2>Doğadan Güç Alın</h2>
+        <p>ÇevikSolar ile güneş enerjisinin nasıl çalıştığını öğrenin ve kendi sisteminizin tahmini üretimini kolayca hesaplayın.</p>
+        <a href="#hesaplama" class="cta">Hemen Hesapla</a>
+      </div>
+    </section>
+
+    <section id="bilgi" class="content section-card">
+      <h2>Güneş Enerjisi Nedir?</h2>
+      <p>
+        Güneş enerjisi, Güneş'ten gelen ışığın fotovoltaik hücreler aracılığıyla elektriğe dönüştürülmesiyle elde edilir.
+        Bu temiz ve yenilenebilir enerji, karbon ayak izini azaltır ve uzun vadede enerji maliyetlerini düşürebilir.
+      </p>
+      <div class="info-grid">
+        <div>
+          <h3>Avantajları</h3>
+          <ul>
+            <li>Yenilenebilir ve temiz enerji</li>
+            <li>Düşük işletme maliyeti</li>
+            <li>Uzun ömürlü sistemler</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Kullanım Alanları</h3>
+          <ul>
+            <li>Evler ve işletmeler</li>
+            <li>Bağımsız güç sistemleri</li>
+            <li>Tarım ve sulama</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="hesaplama" class="content section-card">
+      <h2>Enerji Üretimi Hesaplama Aracı</h2>
+      <p>Basit bir tahmin aracı: panel gücü, panel sayısı ve günlük güneşlenme süresine göre günlük üretim (kWh) hesaplanır.</p>
+
+      <div class="form-grid">
+        <label>1 panel gücü (Watt)
+          <input type="number" id="panelGucu" placeholder="ör: 400" min="0">
+        </label>
+
+        <label>Panel sayısı
+          <input type="number" id="panelSayisi" placeholder="ör: 6" min="0">
+        </label>
+
+        <label>Günlük güneşlenme süresi (saat)
+          <input type="number" id="guneslenme" placeholder="ör: 5" min="0" step="0.1">
+        </label>
+
+        <label>Verimlilik (kayıplar için, %)
+          <input type="number" id="verim" placeholder="ör: 80" min="0" max="100" value="80">
+        </label>
+
+        <button id="hesaplaBtn" class="btn">Hesapla</button>
+      </div>
+
+      <div id="sonuc" class="result" style="display:none;"></div>
+    </section>
+
+    <section id="grafik" class="content section-card">
+      <h2>Günlük Enerji Üretimi Grafiği (Örnek)</h2>
+      <p>Hesapla butonuna bastıkça grafik güncellenir ve son 7 hesaplama grafikte gösterilir.</p>
+      <canvas id="energyChart" height="120"></canvas>
+      <p class="muted">Not: Bu bir tahmin aracıdır. Gerçek üretim yerel konum, panel yönü, gölgeleme ve ekipman kalitesine bağlıdır.</p>
+    </section>
+
+    <section id="iletisim" class="content section-card">
+      <h2>İletişim</h2>
+      <p>Site: <strong>ÇevikSolar</strong></p>
+      <p>E-posta: <a href="mailto:katceviksolar33@gmail.com">katceviksolar33@gmail.com</a></p>
+      <p>Sosyal: <em>(Varsa sosyal medya hesaplarını buraya ekleyebilirsin.)</em></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2025 ÇevikSolar — Smart Solar. Strong Future.</p>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
